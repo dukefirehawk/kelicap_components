@@ -8,7 +8,7 @@
 
 A library of Material Design 2 web components for the [Kelicap](https://github.com/dukefirehawk/kelicap) web framework: buttons, inputs, selects, menus, dialogs, date pickers, tabs, trees and more.
 
-Kelicap Components is a fork of AngularDart Components (`angular_components`), updated for Dart 3.13 and [`package:web`](https://pub.dev/packages/web). The components are Kelicap `@Component`s and `@Directive`s, and they work in both development (DDC) and release (dart2js) builds.
+Kelicap Components is a fork of AngularDart Components (`angular_components`), updated for Dart 3.14 and [`package:web`](https://pub.dev/packages/web). The components are Kelicap `@Component`s and `@Directive`s, and they work in both development (DDC) and release (dart2js) builds.
 
 ## Packages
 
@@ -21,8 +21,8 @@ Kelicap Components is a fork of AngularDart Components (`angular_components`), u
 
 ### Requirements
 
-- Dart SDK 3.13 or later
-- [`kelicap`](https://pub.dev/packages/kelicap) 2.0.1 or later (for Kelicap 1.x, use `kelicap_components` 1.1.3)
+- Dart SDK 3.14 or later (on Dart 3.13, `kelicap_components` 2.0.0)
+- [`kelicap`](https://pub.dev/packages/kelicap) 2.1.0 or later (for Kelicap 1.x, use `kelicap_components` 1.1.3)
 
 ### Installation
 
@@ -30,8 +30,8 @@ Add the package to your app's `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  kelicap: ^2.0.1
-  kelicap_components: ^2.0.0
+  kelicap: ^2.1.0
+  kelicap_components: ^2.1.0
 ```
 
 The components use the Roboto font and the Material Icons font. Load them in your app's `web/index.html`:

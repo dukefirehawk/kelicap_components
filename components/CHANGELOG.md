@@ -1,5 +1,16 @@
 # Change Log
 
+## 2.1.0
+
+### Breaking changes in 2.1.0
+
+* **Breaking:** Requires Dart 3.14.0 or later, where 2.0.0 required Dart 3.13.0, as Kelicap 2.1.0 does. Apps on Dart 3.13 keep getting 2.0.0
+
+### New in 2.1.0
+
+* **Kelicap 2.1:** Requires `kelicap`, `kelicap_forms` and `kelicap_observable` 2.1.0 or later. Their API is the same as in 2.0.0
+* **Dependencies:** Works with `build` 5 as well as 4 (`>=4.0.0 <6.0.0`, where 2.0.0 required `^4.0.0`), so an app can use `build_runner` 2.17 or later
+
 ## 2.0.0
 
 ### Breaking changes in 2.0.0
